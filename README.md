@@ -10,7 +10,7 @@ The report is descriptive: it helps explore patterns in the data, but it does no
 
 ## Dashboard Preview
 
-![HR Analytics Dashboard](images/dashboard.png)
+![HR Analytics Dashboard](HR_Analytics_Dashboard.png)
 
 *Power BI dashboard preview.*
 
